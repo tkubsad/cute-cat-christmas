@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #fff0f8, #e6f2ff); /* Super soft pastel pink to light blue */
+    background-image: url('https://www.shutterstock.com/image-vector/pastel-coloured-christmas-background-snowflakes-600nw-2533303581.jpg'); /* Dreamy Christmas snowflakes and lights */
+    background-size: cover; /* Fills the whole screen beautifully */
+    background-position: center;
+    background-attachment: fixed; /* Stays still for cozy feel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Dancing Script', cursive;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+}
+
+.pop-up-cat {
+    opacity: 0; /* Starts hidden like a wrapped gift */
+    transform: scale(0.3); /* Starts tiny */
+    animation: popUp 2.5s forwards ease-out; /* Pops bigger and bouncier */
+    animation-delay: 0.8s; /* A little wait for more surprise */
+}
+
+.cat-image {
+    width: 500px; /* Extra large and fluffy! */
+    height: auto;
+    border-radius: 50%; /* Round like a soft snowball */
+    box-shadow: 0 0 40px rgba(255, 220, 240, 0.9); /* Warm pink Christmas glow */
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 5.5em; /* Big and bubbly */
+    color: #ff69b4; /* Cute hot pink */
+    text-shadow: 0 0 30px #ffffff, 0 0 50px #ffb6c1; /* Twinkly sparkles */
+    margin: 0;
+    font-family: 'Comic Neue', cursive; /* Super cute playful font */
+}
+
+/* The fun pop-up animation — like a kitty jumping from a present! */
+@keyframes popUp {
+    0% {
+        opacity: 0;
+        transform: scale(0.3) translateY(100px);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.3) translateY(-30px); /* Big bounce! */
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0); /* Lands perfectly */
+    }
+}
